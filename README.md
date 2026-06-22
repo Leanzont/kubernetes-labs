@@ -4,15 +4,35 @@ Hands-on Kubernetes labs built from scratch on Arch Linux using kind (Kubernetes
 
 Each lab has its own folder with a dedicated README explaining what was built, key concepts, and how to run it.
 
+---
+
 ## Labs
 
 | Lab | Name | Concepts |
 |-----|------|----------|
-| lab01 | coming soon | Pods |
+| [lab01](./lab01_first_pod/) | First Pod | Cluster setup, Nodes, Pods, YAML manifests, kubectl basics |
+
+---
 
 ## Tech Stack
 
 - Kubernetes v1.32.2
 - kind v0.27.0
 - kubectl v1.36.2
-- Arch Linux
+- Arch Linux (VMware VM)
+
+---
+
+## Local Setup
+
+This repo uses **kind** (Kubernetes IN Docker) as the local cluster tool.
+
+```bash
+# Create the cluster
+kind create cluster --name k8s-labs
+
+# Verify the node is ready
+kubectl get nodes
+```
+
+No cloud account needed. All labs run locally inside a Docker container acting as a Kubernetes node.
