@@ -11,6 +11,7 @@ Each lab has its own folder with a dedicated README explaining what was built, k
 | Lab | Name | Concepts |
 |-----|------|----------|
 | [lab01](./lab01_first_pod/) | First Pod | Cluster setup, Nodes, Pods, YAML manifests, kubectl basics |
+| [lab02](./lab02_deployment/) | Deployment | Deployments, replicas, self-healing, rolling updates, labels, selectors |
 
 ---
 
