@@ -8,12 +8,15 @@ Each lab has its own folder with a dedicated README explaining what was built, k
 
 ## Labs
 
+
 | Lab | Name | Concepts |
 |-----|------|----------|
 | [lab01](./lab01_first_pod/) | First Pod | Cluster setup, Nodes, Pods, YAML manifests, kubectl basics |
 | [lab02](./lab02_deployment/) | Deployment | Deployments, replicas, self-healing, rolling updates, labels, selectors |
 | [lab03](./lab03_services/) | Service (NodePort) | Services, ClusterIP, NodePort, LoadBalancer, selectors, port mapping |
 | [lab04](./lab04_configmap_secret/) | ConfigMap and Secret | ConfigMaps, Secrets, base64, environment variables, valueFrom |
+| [lab05](./lab05_volumes/) | PersistentVolume and PVC | PersistentVolumes, PersistentVolumeClaims, StorageClass, hostPath, data persistence |
+
 
 ---
 
