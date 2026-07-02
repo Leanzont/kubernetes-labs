@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: namespace-pod
+  namespace: lab-namespace 
+spec:
+  containers:
+    - name: namespace-pod
+      image: nginx
+      ports:
+        - containerPort: 80
